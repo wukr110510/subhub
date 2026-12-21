@@ -1829,7 +1829,7 @@ LOGIN_HTML = """<!doctype html><html lang="zh"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SubHub 登录</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0f172a"><style>{css}</style></head><body>
 <div class="wrap"><div class="login"><h1>🔗 SubHub</h1>
-<div class="sub">个人订阅聚合 · 请登录</div>
+<div class="sub">个人订阅聚合 · 请登录<span style="display:inline-block;background:#14532d;color:#86efac;border-radius:999px;padding:2px 10px;font-size:12px;margin-left:6px;vertical-align:middle">免费开放注册</span></div>
 <div class="card"><form method="post" action="/login" id="login-form" autocomplete="off">
 <input type="hidden" name="preauth" value="{preauth}">
 <label>用户名</label><input type="text" name="username" autocomplete="off" data-lpignore="true" data-1p-ignore readonly onfocus="this.removeAttribute('readonly')" required>
@@ -1851,7 +1851,7 @@ REGISTER_HTML = """<!doctype html><html lang="zh"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SubHub 注册</title><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#0f172a"><style>{css}</style></head><body>
 <div class="wrap"><div class="login"><h1>🔗 SubHub</h1>
-<div class="sub">注册账号 · 聚合你自己的订阅</div>
+<div class="sub">注册账号 · 聚合你自己的订阅<span style="display:inline-block;background:#14532d;color:#86efac;border-radius:999px;padding:2px 10px;font-size:12px;margin-left:6px;vertical-align:middle">免费开放注册</span></div>
 <div class="card"><form method="post" action="/register" id="register-form" autocomplete="off">
 <input type="hidden" name="preauth" value="{preauth}">
 <label>用户名（3-20 位字母/数字/下划线）</label>
