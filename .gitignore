@@ -1,0 +1,4 @@
+data.json
+*.bak*
+__pycache__/
+*.xdb
